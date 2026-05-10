@@ -11,9 +11,16 @@ npm install
 ```
 npx cypress run
 ```
+# To run the test in head mode
+
+```
+npx cypress run --headed --browser chrome
+```
 
 # To run Cypress tests with the reporter
 
 ``` 
-npx cypress run --reporter mochawesome 
+npm run test:allure 
+```
+
 ```
